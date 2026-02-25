@@ -19,4 +19,4 @@ Analyze how Bitcoin market sentiment relates to trader behavior and performance 
 
 ## How to Run
 Open the Jupyter notebook:
-TraderSentimentAnalysis_ipynb.ipynb
+TraderSentimentAnalysis.ipynb
